@@ -46,7 +46,7 @@ A skill funciona para qualquer tópico em tecnologia:
 Mencione o que quer aprender:
 ```
 "Quero aprender Python"
-"Ensinador HTML do zero"
+"Ensina HTML do zero"
 "Aprofundar em algoritmos"
 ```
 
